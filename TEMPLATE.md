@@ -1,10 +1,10 @@
-# Formbricks 6.2 Surveys (Postgres, SpiceDB, Hub, Cube, S3): composer spec
+# Formbricks Surveys (Postgres, SpiceDB, Hub, Cube, S3): composer spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Formbricks 6.2 Surveys (Postgres, SpiceDB, Hub, Cube, S3)** |
+| Name | **Formbricks Surveys (Postgres, SpiceDB, Hub, Cube, S3)** |
 | Description | Open-source surveys and forms with the full v6 stack and Bucket uploads. (72 chars) |
 | Category | Analytics |
 | Icon | `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/formbricks.svg` |

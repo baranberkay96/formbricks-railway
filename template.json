@@ -1,5 +1,5 @@
 {
-  "name": "Formbricks 6.2 Surveys (Postgres, SpiceDB, Hub, Cube, S3)",
+  "name": "Formbricks Surveys (Postgres, SpiceDB, Hub, Cube, S3)",
   "idSeed": "Formbricks 6.2 Surveys (Postgres, SpiceDB, Hub, Cube, S3)",
   "description": "Open-source surveys and forms with the full v6 stack and Bucket uploads.",
   "category": "Analytics",
